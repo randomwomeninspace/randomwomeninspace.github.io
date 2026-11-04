@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Women in Space 2027 – Stockholm, 19–21 May 2027</title>
+  <meta name="description" content="Random Women in Space is a probability workshop held at Stockholm University, Sweden on 19–21 May 2027.">
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+      color: #333;
+      background: #fff;
+      font-size: 20px;
+    }
+    a { color: #1f5f8b; }
+
+    /* ---------- Top menu ---------- */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 10;
+      background: rgba(20, 30, 40, 0.85);
+      text-align: right;
+      padding: 14px 24px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-family: system-ui, sans-serif;
+      font-size: 0.85em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-left: 22px;
+    }
+    nav a:hover { opacity: 0.7; }
+
+    /* ---------- Header banner ---------- */
+    header {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 100px 20px 60px;
+      /* To use your own photo, replace the line below with: */
+         background: linear-gradient(rgba(0,0,0,0.30), rgba(0,0,0,0.30)), url("images/background.jpg") center / cover;
+      /* background: linear-gradient(135deg, #1c2b3a, #3b5872); 
+      */
+    }
+    header h1 {
+      font-size: 3em;
+      font-weight: normal;
+      margin: 0 0 10px;
+    }
+    header h2 {
+      font-weight: normal;
+      font-size: 1.4em;
+      margin: 0 0 6px;
+    }
+    header h3 {
+      font-weight: normal;
+      font-size: 1.1em;
+      margin: 0 0 30px;
+      opacity: 0.85;
+    }
+    .button {
+      display: inline-block;
+      border: 2px solid #fff;
+      color: #fff;
+      padding: 12px 30px;
+      text-decoration: none;
+      font-family: system-ui, sans-serif;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 0.85em;
+    }
+    .button:hover { background: #fff; color: #1c2b3a; }
+
+    /* ---------- Sections ---------- */
+    section { padding: 70px 20px; }
+    section:nth-of-type(even) { background: #f5f5f3; }
+    .container { max-width: 850px; margin: 0 auto; }
+    section h2 {
+      text-align: center;
+      font-weight: normal;
+      font-size: 2em;
+      margin: 0 0 30px;
+    }
+
+    /* ---------- Speakers ---------- */
+    .speakers {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+    .speaker { width: 220px; text-align: center; }
+    .speaker .photo {
+      width: 150px; height: 150px;
+      border-radius: 50%;
+      margin: 0 auto 15px;
+      background: #d9dde2;
+      object-fit: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2em;
+      color: #888;
+    }
+    .speaker h3 { margin: 0; font-weight: normal; font-size: 1.15em; }
+    .speaker p { margin: 4px 0 0; font-size: 0.9em; color: #666; }
+    /* ---------- Funder logo ---------- */
+    .funder {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .funder img {
+      height: 120px;
+      width: auto;
+    }
+    .funder p { margin: 0; }
+    /* ---------- Footer ---------- */
+    footer {
+      background: #1c2b3a;
+      color: #ccc;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.85em;
+    }
+    footer a { color: #fff; }
+
+    /* Keep section headings visible below the fixed menu when jumping to them */
+    section { scroll-margin-top: 50px; }
+    .nowrap { white-space: nowrap; }
+    header h1 { line-height: 1.2; }
+
+    /* ---------- Phones ---------- */
+    @media (max-width: 600px) {
+      /* Menu becomes one row you can swipe sideways */
+      nav {
+        text-align: left;
+        padding: 12px 16px;
+        white-space: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      nav::-webkit-scrollbar { display: none; }
+      nav a { margin: 0 18px 0 0; font-size: 0.75em; }
+      header { min-height: 75vh; padding: 80px 16px 50px; }
+      header h1 { font-size: 2.2em; }
+      header h2 { font-size: 1.2em; }
+      header h3 { font-size: 1em; }
+      section { padding: 50px 16px; }
+      section h2 { font-size: 1.7em; margin-bottom: 20px; }
+      /* Two speakers per row with smaller photos */
+      .speakers { gap: 24px 16px; }
+      .speaker { width: 140px; }
+      .speaker .photo { width: 110px; height: 110px; }
+      .container { overflow-wrap: break-word; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#speakers">Speakers</a>
+    <a href="#programme">Programme</a>
+    <a href="#registration">Registration</a>
+    <a href="#venue">Venue</a>
+    <a href="#accommodation">Accommodation</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Random Women in Space</h1>
+    <h2><span class="nowrap">A workshop on spatial random systems and their applications</span>  </h2>
+    <h2><span class="nowrap">Stockholm University, Sweden</span>  </h2>
+    <h2> <span class="nowrap">19–21 May 2027</span> </h2>
+    <!-- <a class="button" href="[LINK TO REGISTRATION FORM]" target="_blank">Register</a> -->
+     <a class="button" target="_blank">Registration opening soon</a>
+  </header>
+
+  <section id="overview">
+    <div class="container">
+      <!-- <h2>Overview</h2> -->
+      <p>This workshop centres on spatial random systems, both in mathematics and in their applications across science. Our aim is to bring together researchers working in this area and stimulate discussions on new research directions. The workshop features an all-female list of speakers and the programme includes an interdisciplinary session featuring researchers from institutes in the Stockholm area. </p>
+      <p>The programme will also include contributed talks, and we warmly encourage participants to present their work. We are also able to offer some financial support for travel and accommodation. If you would like to give a talk and/or apply for financial support, please indicate this on the registration form.</p>
+      <p>The workshop is funded by the <a href="https://spp2265.wias-berlin.de/index.php">DFG Priority Programme SPP 2265 Random Geometric Systems</a>.</p>
+      <p>Participants of all genders are very welcome to attend!</p>
+    </div>
+  </section>
+
+  <section id="speakers">
+    <div class="container">
+      <h2>Invited speakers</h2>
+      <div class="speakers">
+        <!-- To add a photo, replace the <div class="photo">…</div> line with:
+             <img class="photo" src="images/name.jpg" alt="Speaker Name"> -->
+        <div class="speaker">
+          <div class="photo">?</div>
+          <h3>To be announced</h3>
+          <p>[Affiliation]</p>
+        </div>
+        <!-- <div class="speaker">
+          <div class="photo">?</div>
+          <h3><a href="[SPEAKER WEBSITE]">[Speaker Name]</a></h3>
+          <p>[Affiliation]</p>
+        </div>
+        <div class="speaker">
+          <div class="photo">?</div>
+          <h3><a href="[SPEAKER WEBSITE]">[Speaker Name]</a></h3>
+          <p>[Affiliation]</p>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <section id="programme">
+    <div class="container">
+      <h2>Programme</h2>
+      <p style="text-align: center;">The workshop will begin on Wednesday morning and end around lunchtime on Friday.  </p>
+      <p style="text-align: center;"><em>The detailed programme will be available soon. </em></p>
+    </div>
+  </section>
+
+  <section id="registration">
+    <div class="container">
+      <h2>Registration</h2>
+        <p style="text-align: center;"><em>More details will be available soon.</em></p>
+    </div>
+  </section>
+
+  <section id="venue">
+    <div class="container">
+      <h2>Venue</h2>
+      <p>The workshop will take place at the Department of Mathematics, Stockholm University,<br>
+        Albanovägen 28, House 1 in Albano.</p>
+      <!-- 
+        <h3>Getting there</h3>
+        <p>[Directions: nearest train or bus stop, travel time from the station or airport.]</p>
+      -->
+    </div>
+  </section>
+
+  <section id="accommodation">
+    <div class="container">
+      <h2>Accommodation</h2>
+      <p style="text-align: center;"><em>More details will be available soon.</em></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h3>Organizers</h3>
+      <p>Mia Deijfen, Céline Kerriou, Tiffany Y. Y. Lo (Stockholm University)</p>
+      <p>In case of any questions, feel free to contact us via email at
+        <a href="mailto:celine.kerriou@math.su.se">celine.kerriou@math.su.se</a>.</p>
+      <h3>Funded by</h3>
+      <div class="funder">
+        <a href="https://spp2265.wias-berlin.de/index.php">
+          <img src="images/SPP2265_logo.png" alt="SPP 2265 logo">
+        </a>
+        <p><a href="https://spp2265.wias-berlin.de/index.php">DFG Priority Programme SPP 2265 Random Geometric Systems</a></p>
+      </div>
+    </div>
+  </section>
+
+
+</body>
+</html>
