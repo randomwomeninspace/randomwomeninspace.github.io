@@ -120,6 +120,7 @@
       display: flex;
       align-items: center;
       gap: 16px;
+      flex-wrap: wrap;
     }
     .funder img {
       height: 120px;
@@ -143,6 +144,9 @@
 
     /* ---------- Phones ---------- */
     @media (max-width: 600px) {
+       body { font-size: 17px; }
+      .funder img { height: 80px; }
+      .button { padding: 10px 18px; letter-spacing: 0.5px;}
       /* Menu becomes one row you can swipe sideways */
       nav {
         text-align: left;
@@ -174,15 +178,15 @@
     <a href="#overview">Overview</a>
     <a href="#speakers">Speakers</a>
     <a href="#programme">Programme</a>
-    <a href="#registration">Registration</a>
+    <!-- <a href="#registration">Registration</a>  -->
     <a href="#venue">Venue</a>
-    <a href="#accommodation">Accommodation</a>
+    <!-- <a href="#accommodation">Accommodation</a> -->
     <a href="#contact">Contact</a>
   </nav>
 
   <header>
     <h1>Random Women in Space</h1>
-    <h2><span class="nowrap">A workshop on spatial random systems and their applications</span>  </h2>
+    <h2>A workshop on spatial random systems and their applications  </h2>
     <h2><span class="nowrap">Stockholm University, Sweden</span>  </h2>
     <h2> <span class="nowrap">19–21 May 2027</span> </h2>
     <!-- <a class="button" href="[LINK TO REGISTRATION FORM]" target="_blank">Register</a> -->
