@@ -81,7 +81,8 @@
       font-size: 0.85em;
     }
     .button:hover { background: #fff; color: #1c2b3a; }
-
+    .button-dark { color: #1c2b3a; border-color: #1c2b3a; }
+    .button-dark:hover { background: #1c2b3a; color: #fff; }
     /* ---------- Sections ---------- */
     section { padding: 70px 20px; }
     section:nth-of-type(even) { background: #f5f5f3; }
@@ -170,6 +171,28 @@
       .speaker .photo { width: 110px; height: 110px; }
       .container { overflow-wrap: break-word; }
     }
+       /* ---------- Venue: map + photo ---------- */
+    .venue-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 25px;
+    }
+    .map iframe,
+    .campus {
+      width: 100%;
+      height: 350px;
+      border: 0;
+      display: block;
+    }
+    .campus {
+      object-fit: cover;
+    }
+    @media (max-width: 600px) {
+      .venue-grid { grid-template-columns: 1fr; }
+      .map iframe,
+      .campus { height: 250px; }
+    }
   </style>
 </head>
 <body>
@@ -178,7 +201,7 @@
     <a href="#overview">Overview</a>
     <a href="#speakers">Speakers</a>
     <a href="#programme">Programme</a>
-    <!-- <a href="#registration">Registration</a>  -->
+    <a href="#registration">Registration</a> 
     <a href="#venue">Venue</a>
     <!-- <a href="#accommodation">Accommodation</a> -->
     <a href="#contact">Contact</a>
@@ -189,7 +212,6 @@
     <h2>A workshop on spatial random systems and their applications  </h2>
     <h2><span class="nowrap">Stockholm University, Sweden</span>  </h2>
     <h2> <span class="nowrap">19–21 May 2027</span> </h2>
-    <!-- <a class="button" href="[LINK TO REGISTRATION FORM]" target="_blank">Register</a> -->
      <a class="button" target="_blank">Registration opening soon</a>
   </header>
 
@@ -197,7 +219,7 @@
     <div class="container">
       <!-- <h2>Overview</h2> -->
       <p>This workshop centres on spatial random systems, both in mathematics and in their applications across science. Our aim is to bring together researchers working in this area and stimulate discussions on new research directions. The workshop features an all-female list of speakers and the programme includes an interdisciplinary session featuring researchers from institutes in the Stockholm area. </p>
-      <p>The programme will also include contributed talks and we warmly encourage participants to present their work. We are also able to offer some financial support for travel and accommodation for female junior researchers. If you would like to give a talk and/or apply for financial support, please indicate this on the registration form.</p>
+      <p>The programme will also include contributed talks and we warmly encourage participants to present their work. We are also able to offer some financial support for travel and accommodation for female junior researchers (postdocs, PhD and Master's students). If you would like to give a talk and/or apply for financial support, please indicate this on the registration form.</p>
       <p>The workshop is funded by the <a href="https://spp2265.wias-berlin.de/index.php">DFG Priority Programme SPP 2265 Random Geometric Systems</a>.</p>
       <p>Participants of all genders are very welcome to attend!</p>
     </div>
@@ -205,20 +227,42 @@
 
   <section id="speakers">
     <div class="container">
-      <h2>Invited speakers</h2>
+      <h2> Invited speakers</h2>
       <div class="speakers">
         <!-- To add a photo, replace the <div class="photo">…</div> line with:
              <img class="photo" src="images/name.jpg" alt="Speaker Name"> -->
         <div class="speaker">
-          <!-- <div class="photo"></div> -->
-          <h3>To be announced</h3>
-        </div>
-        <!-- <div class="speaker">
-          <div class="photo">?</div>
-          <h3><a href="[SPEAKER WEBSITE]">[Speaker Name]</a></h3>
-          <p>[Affiliation]</p>
+          <img class="photo" src="images/hanna.jpeg" alt="Hanna Döring"> 
+          <h3><a href="https://fis.uni-osnabrueck.de/vivouos/display/DoHa399">Hanna Döring </a></h3>
+          <p>Universität Osnabrück</p>
         </div>
         <div class="speaker">
+            <img class="photo" src="images/maddalena.jpg" alt="Maddalena Donà">
+          <h3><a href="https://www.su.se/profiles/m/mado6939">Maddalena Donà </a></h3>
+          <p>Stockholm University</p>
+        </div>
+         <div class="speaker">
+          <img class="photo" src="images/julia.jpg" alt="Júlia Komjáthy">
+          <h3><a href="https://diamhomes.ewi.tudelft.nl/~jkomjathy/">Júlia Komjáthy </a></h3>
+          <p>TU Delft</p>
+        </div>
+         <div class="speaker">
+          <img class="photo" src="images/aila.jpeg" alt="Aila Särkkä"> 
+          <h3><a href="https://www.chalmers.se/en/persons/aila">Aila Särkkä </a></h3>
+          <p>Chalmers University of Technology</p>
+        </div>
+        <div class="speaker">
+            <img class="photo" src="images/Clara.jpg" alt="Clara Stegehuis">
+          <h3><a href="https://www.clarastegehuis.nl/">Clara Stegehuis</a></h3>
+          <p>Twente University</p>
+        </div>
+        <div class="speaker">
+           <img class="photo" src="images/leoni.jpeg" alt="Leoni Carla Wirth"> 
+          <h3><a href="https://www.leonicarlawirth.org/">Leoni Carla Wirth </a></h3>
+          <p>Imperial College London</p>
+        </div>
+        
+        <!-- <div class="speaker">
           <div class="photo">?</div>
           <h3><a href="[SPEAKER WEBSITE]">[Speaker Name]</a></h3>
           <p>[Affiliation]</p>
@@ -234,20 +278,27 @@
       <p style="text-align: center;"><em>The detailed programme will be available soon. </em></p>
     </div>
   </section>
-<!-- 
+
   <section id="registration">
     <div class="container">
       <h2>Registration</h2>
-        <p style="text-align: center;"><em>More details will be available soon.</em></p>
+        <p>Further information coming soon.
+      </p>
     </div>
-  </section> -->
+  </section>
 
-  <section id="venue">
+   <section id="venue">
     <div class="container">
       <h2>Venue</h2>
       <p>The workshop will take place at the Department of Mathematics, Stockholm University,<br>
         Albanovägen 28, House 1 in Albano.</p>
-      <!-- 
+      <div class="venue-grid">
+        <img class="campus" src="images/background.jpg" alt="Stockholm University campus in Albano">
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d538.6569261916968!2d18.054404571513274!3d59.354691930809196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f9d7e65ac9abf%3A0x1bda546e498c2eed!2sCampus%20Albano%20hus%201!5e0!3m2!1sen!2sde!4v1795603623056!5m2!1sen!2sde" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+      <!--
         <h3>Getting there</h3>
         <p>[Directions: nearest train or bus stop, travel time from the station or airport.]</p>
       -->
@@ -260,7 +311,6 @@
       <p style="text-align: center;"><em>More details will be available soon.</em></p>
     </div>
   </section> -->
-
   <section id="contact">
     <div class="container">
       <h3>Organizers</h3>
@@ -276,7 +326,5 @@
       </div>
     </div>
   </section>
-
-
 </body>
 </html>
